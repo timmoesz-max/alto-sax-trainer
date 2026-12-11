@@ -1,9 +1,7 @@
-ALTO AKKOORDEN TRAINER - UPDATE
+ALTO ARPEGGIO TRAINER – MICROFOONUPDATE
 
-Upload deze drie bestanden naar de hoofdmap (root) van je GitHub repository:
-- index.html
-- manifest.webmanifest
-- sw.js
+Upload de bestanden index.html, manifest.webmanifest en sw.js naar de hoofdmap van je GitHub-repository. Vervang bestaande bestanden en commit de wijzigingen.
 
-Kies bij bestaande bestanden voor Replace/Overwrite en commit de wijzigingen.
-Daarna wordt de site automatisch bijgewerkt via GitHub Pages.
+Open daarna je GitHub Pages-site in Chrome. Kies in de oefening Speel en laat controleren > Start microfoon en geef Chrome toestemming. Speel elke noot apart en duidelijk.
+
+De microfoonfunctie vereist HTTPS (GitHub Pages is HTTPS). De herkenning is experimenteel en werkt het best in een stille ruimte. De app rekent voor altsaxofoon geschreven noten om naar het gehoorde geluid (Eb-transpositie). De voorbeeldtoon is elektronisch, geen echte saxofoonklank.
