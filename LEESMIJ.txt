@@ -1,14 +1,9 @@
-ALTO AKKOORDEN TRAINER
+ALTO AKKOORDEN TRAINER - UPDATE
 
-Dit is een eenvoudige webapp (PWA) voor Android en Chrome.
+Upload deze drie bestanden naar de hoofdmap (root) van je GitHub repository:
+- index.html
+- manifest.webmanifest
+- sw.js
 
-Lokaal testen:
-- Open index.html in een browser. De basisfuncties werken meteen.
-
-Online zetten en installeren:
-- Upload de bestanden index.html, manifest.webmanifest en sw.js naar een GitHub-repository.
-- Schakel GitHub Pages in via Settings > Pages > Deploy from a branch > main > /(root).
-- Open de gepubliceerde HTTPS-link in Chrome op Android.
-- Kies Chrome-menu (⋮) > Toevoegen aan startscherm of App installeren.
-
-Dit is een webapp, geen APK-bestand. Ze werkt via Chrome en kan na installatie als app-icoon op het startscherm staan.
+Kies bij bestaande bestanden voor Replace/Overwrite en commit de wijzigingen.
+Daarna wordt de site automatisch bijgewerkt via GitHub Pages.
